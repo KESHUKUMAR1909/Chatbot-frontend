@@ -1,0 +1,89 @@
+/* Chat.css */
+
+.chat-bot {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chat-bot h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* Chat history box */
+.chat-history {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  height: 300px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  margin-bottom: 15px;
+}
+
+/* Each message */
+.chat-message {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 80%;
+  line-height: 1.4;
+}
+
+/* User vs AI message style */
+.chat-message.user {
+  background: #0078ff;
+  color: white;
+  margin-left: auto;
+  text-align: right;
+}
+
+.chat-message.ai {
+  background: #eaeaea;
+  color: #333;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Input area */
+.chat-bot form {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-bot input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.2s ease;
+}
+
+.chat-bot input:focus {
+  border-color: #0078ff;
+}
+
+/* Send button */
+.chat-bot button {
+  padding: 10px 16px;
+  background: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chat-bot button:hover {
+  background: #005ec2;
+}

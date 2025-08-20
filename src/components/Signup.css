@@ -1,0 +1,18 @@
+.sign-up{
+    display: flex;
+    width: 30vw;
+    margin: auto;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+.sign-up > input{
+    padding: 20px;
+    border-radius: 2px;
+}
+.sign-up >button{
+    padding: 20px;
+    background-color: rgb(149, 198, 149);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
